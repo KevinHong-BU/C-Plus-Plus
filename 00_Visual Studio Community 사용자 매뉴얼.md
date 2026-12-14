@@ -1,4 +1,4 @@
-# Visual Studio Community 학생용 사용자 매뉴얼
+# Visual Studio Community 사용자 매뉴얼
 
 Oct 16, 2026 · @Kyungho Hong
 
